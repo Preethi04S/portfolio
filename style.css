@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #0b0f14;
+    color: #e6e6e6;
+    line-height: 1.7;
+}
+
+.hero {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #141a22, #000);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3.8rem;
+    letter-spacing: 1px;
+}
+
+.hero p {
+    color: #9fb3c8;
+    margin-top: 10px;
+}
+
+.socials {
+    margin-top: 30px;
+}
+
+.socials a {
+    margin: 0 12px;
+    font-size: 1.6rem;
+    color: #00ffd5;
+    transition: 0.3s;
+}
+
+.socials a:hover {
+    text-shadow: 0 0 12px #00ffd5;
+}
+
+.section {
+    padding: 80px 12%;
+}
+
+.section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+    border-left: 4px solid #00ffd5;
+    padding-left: 12px;
+}
+
+.card {
+    background: #121821;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.glow {
+    box-shadow: 0 0 25px rgba(0, 255, 213, 0.25);
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.skills li {
+    margin-bottom: 10px;
+}
+
+.muted {
+    color: #9fb3c8;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #777;
+}
+
+/* Animations */
+.hidden {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.9s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 1.2s forwards;
+}
+
+.delay {
+    animation-delay: 0.6s;
+}
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
